@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Recomendación - Vectores IA</title>
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
+
+<!-- Navbar: Barra de navegación -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">
+            <span class="logo-icon">📐</span>
+            <span class="logo-text">Vectores IA</span>
+        </div>
+        
+        <ul class="nav-menu">
+            <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+            <li class="nav-item"><a href="conceptos.html" class="nav-link">Conceptos</a></li>
+            <li class="nav-item"><a href="interaccion.html" class="nav-link">Interacción</a></li>
+            <li class="nav-item"><a href="similitud.html" class="nav-link">Similitud</a></li>
+            <li class="nav-item"><a href="recomendacion.html" class="nav-link active">Recomendación</a></li>
+            <li class="nav-item"><a href="cluster.html" class="nav-link">Clusters</a></li>
+        </ul>
+        
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </div>
+</nav>
+
+<!-- Sección de Recomendación: Sistema Simulado -->
+<section class="recommendation-section">
+    <h2 class="section-title">Sistema de Recomendación</h2>
+    <p class="section-subtitle">Basado en tu vector, el algoritmo sugiere contenido similar</p>
+    
+    <div class="recommendation-container">
+        <div class="user-profile">
+            <h3>Tu perfil vectorial</h3>
+            <canvas id="userProfileCanvas" width="300" height="300"></canvas>
+            <div id="userVector" class="vector-display"></div>
+            
+            <div class="profile-actions">
+                <button id="randomizeBtn" class="action-button">🎲 Perfil aleatorio</button>
+                <button id="resetBtn" class="action-button">🔄 Resetear</button>
+            </div>
+        </div>
+        
+        <div class="recommendations-list">
+            <h3>Contenido recomendado para ti</h3>
+            <p class="recommendations-subtitle">Ordenado por relevancia según tu vector de intereses</p>
+            <div id="recommendationCards" class="recommendation-cards"></div>
+        </div>
+    </div>
+    
+    <div class="algorithm-explanation">
+        <h3>¿Cómo funciona el algoritmo?</h3>
+        <div class="steps-container">
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h4>Análisis del perfil</h4>
+                    <p>El sistema convierte tus intereses en un vector matemático multidimensional</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h4>Comparación con contenidos</h4>
+                    <p>Cada contenido también tiene su vector. Se calcula la similitud coseno con tu perfil</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h4>Ordenamiento y filtrado</h4>
+                    <p>Los contenidos se ordenan por similitud de mayor a menor</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h4>Presentación personalizada</h4>
+                    <p>Se muestran las mejores coincidencias adaptadas a tus intereses</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="navigation-buttons">
+        <a href="similitud.html" class="nav-button prev">← Similitud</a>
+        <a href="cluster.html" class="nav-button next">Siguiente: Clusters →</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>Sistema educativo sobre vectores y algoritmos de recomendación</p>
+    <p>Esteban Santos, Martin Cordero</p>
+    <p>Universidad de las Fuerzas Armadas ESPE</p>
+    <p>Copyright 2026</p>
+</footer>
+
+<script src="./scripts/recomendacion.js"></script>
+</body>
+</html>

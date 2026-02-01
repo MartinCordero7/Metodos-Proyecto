@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vectores y Recomendación en Redes Sociales</title>
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
+
+<!-- Navbar: Barra de navegación -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">
+            <span class="logo-icon">📐</span>
+            <span class="logo-text">Vectores IA</span>
+        </div>
+        
+        <ul class="nav-menu">
+            <li class="nav-item"><a href="index.html" class="nav-link active">Inicio</a></li>
+            <li class="nav-item"><a href="conceptos.html" class="nav-link">Conceptos</a></li>
+            <li class="nav-item"><a href="interaccion.html" class="nav-link">Interacción</a></li>
+            <li class="nav-item"><a href="similitud.html" class="nav-link">Similitud</a></li>
+            <li class="nav-item"><a href="recomendacion.html" class="nav-link">Recomendación</a></li>
+            <li class="nav-item"><a href="cluster.html" class="nav-link">Clusters</a></li>
+        </ul>
+        
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section: Introducción Visual -->
+<section id="hero" class="hero">
+    <div class="hero-text">
+        <h1>Los usuarios no son perfiles</h1>
+        <h2>Son vectores de intereses</h2>
+        <p>
+            Los algoritmos de recomendación representan gustos y
+            comportamientos como vectores matemáticos para encontrar similitudes.
+        </p>
+        <a href="conceptos.html" class="cta-button">Explorar cómo funciona →</a>
+    </div>
+
+    <div class="hero-canvas">
+        <canvas id="vectorCanvas" width="600" height="600"></canvas>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>Sistema educativo sobre vectores y algoritmos de recomendación</p>
+    <p>Esteban Santos, Martin Cordero</p>
+    <p>Universidad de las Fuerzas Armadas ESPE</p>
+    <p>Copyright 2026</p>
+</footer>
+
+<script src="./scripts/hero.js"></script>
+</body>
+</html>

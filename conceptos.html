@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conceptos Fundamentales - Vectores IA</title>
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
+
+<!-- Navbar: Barra de navegación -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">
+            <span class="logo-icon">📐</span>
+            <span class="logo-text">Vectores IA</span>
+        </div>
+        
+        <ul class="nav-menu">
+            <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+            <li class="nav-item"><a href="conceptos.html" class="nav-link active">Conceptos</a></li>
+            <li class="nav-item"><a href="interaccion.html" class="nav-link">Interacción</a></li>
+            <li class="nav-item"><a href="similitud.html" class="nav-link">Similitud</a></li>
+            <li class="nav-item"><a href="recomendacion.html" class="nav-link">Recomendación</a></li>
+            <li class="nav-item"><a href="cluster.html" class="nav-link">Clusters</a></li>
+        </ul>
+        
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </div>
+</nav>
+
+<!-- Panel Explicativo: Conceptos Fundamentales -->
+<section class="explanation-section">
+    <h2 class="section-title">Conceptos Fundamentales</h2>
+    <p class="section-subtitle">Base teórica para comprender cómo funcionan los algoritmos de recomendación</p>
+    
+    <div class="cards-container">
+        <div class="info-card">
+            <div class="card-icon">📐</div>
+            <h3>¿Qué es un vector?</h3>
+            <p>Un vector es una representación matemática que tiene magnitud y dirección. En redes sociales, cada usuario se representa como un vector donde cada dimensión indica el nivel de interés en una categoría específica.</p>
+            <div class="card-details">
+                <h4>Ejemplo práctico:</h4>
+                <p>Usuario A = (Tecnología: 80, Deportes: 30, Arte: 20)</p>
+                <p>Esto significa que el Usuario A tiene alto interés en tecnología, bajo en deportes y muy bajo en arte.</p>
+            </div>
+        </div>
+        
+        <div class="info-card">
+            <div class="card-icon">🌐</div>
+            <h3>Espacio de características</h3>
+            <p>Es un espacio matemático multidimensional donde cada eje representa una característica (tecnología, deportes, arte, etc.). Los usuarios y contenidos se ubican en este espacio según sus atributos.</p>
+            <div class="card-details">
+                <h4>Conceptos clave:</h4>
+                <ul>
+                    <li><strong>Dimensiones:</strong> Cada interés es una dimensión</li>
+                    <li><strong>Posición:</strong> Define el perfil del usuario</li>
+                    <li><strong>Distancia:</strong> Usuarios cercanos tienen intereses similares</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="info-card">
+            <div class="card-icon">🎯</div>
+            <h3>¿Por qué vectores?</h3>
+            <p>Los vectores permiten calcular similitudes matemáticamente. Dos usuarios con intereses similares tendrán vectores cercanos, facilitando las recomendaciones personalizadas automáticas.</p>
+            <div class="card-details">
+                <h4>Ventajas:</h4>
+                <ul>
+                    <li>Cálculo rápido y eficiente</li>
+                    <li>Escalable a millones de usuarios</li>
+                    <li>Permite personalización precisa</li>
+                    <li>Adaptable a nuevos intereses</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="info-card">
+            <div class="card-icon">⚠️</div>
+            <h3>Riesgos: Burbujas de filtros</h3>
+            <p>Agrupar usuarios similares puede crear "burbujas de información" donde solo se recomienda contenido afín, limitando la exposición a perspectivas diversas y generando sesgo algorítmico.</p>
+            <div class="card-details">
+                <h4>Consecuencias:</h4>
+                <ul>
+                    <li>Polarización de opiniones</li>
+                    <li>Falta de diversidad informativa</li>
+                    <li>Refuerzo de sesgos existentes</li>
+                    <li>Aislamiento digital</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <div class="navigation-buttons">
+        <a href="index.html" class="nav-button prev">← Volver al inicio</a>
+        <a href="interaccion.html" class="nav-button next">Siguiente: Interacción →</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>Sistema educativo sobre vectores y algoritmos de recomendación</p>
+    <p>Esteban Santos, Martin Cordero</p>
+    <p>Universidad de las Fuerzas Armadas ESPE</p>
+    <p>Copyright 2026</p>
+</footer>
+
+<script src="./scripts/navbar.js"></script>
+</body>
+</html>

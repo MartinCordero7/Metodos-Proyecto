@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Similitud Vectorial - Vectores IA</title>
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
+
+<!-- Navbar: Barra de navegación -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">
+            <span class="logo-icon">📐</span>
+            <span class="logo-text">Vectores IA</span>
+        </div>
+        
+        <ul class="nav-menu">
+            <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+            <li class="nav-item"><a href="conceptos.html" class="nav-link">Conceptos</a></li>
+            <li class="nav-item"><a href="interaccion.html" class="nav-link">Interacción</a></li>
+            <li class="nav-item"><a href="similitud.html" class="nav-link active">Similitud</a></li>
+            <li class="nav-item"><a href="recomendacion.html" class="nav-link">Recomendación</a></li>
+            <li class="nav-item"><a href="cluster.html" class="nav-link">Clusters</a></li>
+        </ul>
+        
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </div>
+</nav>
+
+<!-- Sección de Similitud: Cálculo Vectorial -->
+<section class="similarity-section">
+    <h2 class="section-title">Cálculo de Similitud Vectorial</h2>
+    <p class="section-subtitle">La similitud coseno mide qué tan cercanos son dos vectores (0 = opuestos, 1 = idénticos)</p>
+    
+    <div class="similarity-container">
+        <canvas id="similarityCanvas" width="600" height="600"></canvas>
+        
+        <div class="similarity-panel">
+            <h3>Similitudes calculadas</h3>
+            <div id="similarityResults" class="similarity-results"></div>
+            
+            <div class="explanation-box">
+                <h4>¿Cómo funciona?</h4>
+                <p>El algoritmo calcula el ángulo entre vectores. A menor ángulo, mayor similitud. Esto permite identificar usuarios con intereses afines sin conocer explícitamente qué tienen en común.</p>
+                
+                <h4 style="margin-top: 20px;">Fórmula matemática:</h4>
+                <div class="formula">
+                    <p>similitud = cos(θ) = (A · B) / (||A|| × ||B||)</p>
+                </div>
+                
+                <h4 style="margin-top: 20px;">Interpretación:</h4>
+                <ul style="margin-top: 10px; padding-left: 20px; color: #cbd5e1;">
+                    <li><strong>1.0</strong> - Vectores idénticos (mismos intereses)</li>
+                    <li><strong>0.7-0.9</strong> - Alta similitud (muy compatibles)</li>
+                    <li><strong>0.4-0.6</strong> - Similitud moderada</li>
+                    <li><strong>0.0-0.3</strong> - Baja similitud (intereses distintos)</li>
+                    <li><strong>0.0</strong> - Vectores perpendiculares (sin relación)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <div class="navigation-buttons">
+        <a href="interaccion.html" class="nav-button prev">← Interacción</a>
+        <a href="recomendacion.html" class="nav-button next">Siguiente: Recomendación →</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>Sistema educativo sobre vectores y algoritmos de recomendación</p>
+    <p>Esteban Santos, Martin Cordero</p>
+    <p>Universidad de las Fuerzas Armadas ESPE</p>
+    <p>Copyright 2026</p>
+</footer>
+
+<script src="./scripts/similitud.js"></script>
+</body>
+</html>

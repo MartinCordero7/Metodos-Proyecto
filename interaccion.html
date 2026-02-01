@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interacción - Vectores IA</title>
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
+
+<!-- Navbar: Barra de navegación -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">
+            <span class="logo-icon">📐</span>
+            <span class="logo-text">Vectores IA</span>
+        </div>
+        
+        <ul class="nav-menu">
+            <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+            <li class="nav-item"><a href="conceptos.html" class="nav-link">Conceptos</a></li>
+            <li class="nav-item"><a href="interaccion.html" class="nav-link active">Interacción</a></li>
+            <li class="nav-item"><a href="similitud.html" class="nav-link">Similitud</a></li>
+            <li class="nav-item"><a href="recomendacion.html" class="nav-link">Recomendación</a></li>
+            <li class="nav-item"><a href="cluster.html" class="nav-link">Clusters</a></li>
+        </ul>
+        
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </div>
+</nav>
+
+<!-- Sección de Interacción: Modificar Intereses -->
+<section class="interaction-section">
+    <h2 class="section-title">Modifica tus intereses</h2>
+    <p class="section-subtitle">Ajusta los sliders para ver cómo cambia tu vector en tiempo real</p>
+    
+    <div class="interaction-content">
+        <div class="interaction-left">
+            <div class="canvas-container">
+                <canvas id="interactionCanvas" width="600" height="600"></canvas>
+            </div>
+        </div>
+        
+        <div class="interaction-right">
+            <div class="controls-container">
+                <div class="control-group">
+                    <label for="techSlider">
+                        <span class="label-icon">💻</span>
+                        <span>Tecnología</span>
+                        <span id="techValue" class="value-display">50</span>
+                    </label>
+                    <input type="range" id="techSlider" min="0" max="100" value="50" class="slider">
+                </div>
+                
+                <div class="control-group">
+                    <label for="sportsSlider">
+                        <span class="label-icon">⚽</span>
+                        <span>Deportes</span>
+                        <span id="sportsValue" class="value-display">50</span>
+                    </label>
+                    <input type="range" id="sportsSlider" min="0" max="100" value="50" class="slider">
+                </div>
+                
+                <div class="control-group">
+                    <label for="artSlider">
+                        <span class="label-icon">🎨</span>
+                        <span>Arte</span>
+                        <span id="artValue" class="value-display">50</span>
+                    </label>
+                    <input type="range" id="artSlider" min="0" max="100" value="50" class="slider">
+                </div>
+            </div>
+            
+            <div class="info-panel">
+                <h3>Tu vector actual</h3>
+                <div id="vectorValues" class="vector-values">
+                    <div class="vector-item">
+                        <span class="vector-label">💻 Tecnología:</span>
+                        <span id="techDisplay" class="vector-number">50</span>
+                    </div>
+                    <div class="vector-item">
+                        <span class="vector-label">⚽ Deportes:</span>
+                        <span id="sportsDisplay" class="vector-number">50</span>
+                    </div>
+                    <div class="vector-item">
+                        <span class="vector-label">🎨 Arte:</span>
+                        <span id="artDisplay" class="vector-number">50</span>
+                    </div>
+                </div>
+                <div class="vector-magnitude">
+                    <strong>Magnitud del vector:</strong>
+                    <span id="magnitude">86.60</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="navigation-buttons">
+        <a href="conceptos.html" class="nav-button prev">← Conceptos</a>
+        <a href="similitud.html" class="nav-button next">Siguiente: Similitud →</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>Sistema educativo sobre vectores y algoritmos de recomendación</p>
+    <p>Esteban Santos, Martin Cordero</p>
+    <p>Universidad de las Fuerzas Armadas ESPE</p>
+    <p>Copyright 2026</p>
+</footer>
+
+<script src="./scripts/interaccion.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clusters - Vectores IA</title>
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
+
+<!-- Navbar: Barra de navegación -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">
+            <span class="logo-icon">📐</span>
+            <span class="logo-text">Vectores IA</span>
+        </div>
+        
+        <ul class="nav-menu">
+            <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+            <li class="nav-item"><a href="conceptos.html" class="nav-link">Conceptos</a></li>
+            <li class="nav-item"><a href="interaccion.html" class="nav-link">Interacción</a></li>
+            <li class="nav-item"><a href="similitud.html" class="nav-link">Similitud</a></li>
+            <li class="nav-item"><a href="recomendacion.html" class="nav-link">Recomendación</a></li>
+            <li class="nav-item"><a href="cluster.html" class="nav-link active">Clusters</a></li>
+        </ul>
+        
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </div>
+</nav>
+
+<!-- Sección de Clusters: Agrupación de Usuarios -->
+<section class="cluster-section">
+    <h2 class="section-title">Visualización de Clusters</h2>
+    <p class="section-subtitle">Usuarios con vectores similares forman grupos naturales</p>
+    
+    <div class="cluster-container">
+        <canvas id="clusterCanvas" width="700" height="700"></canvas>
+        
+        <div class="cluster-info">
+            <h3>Interpretación</h3>
+            <div class="cluster-legend">
+                <div class="legend-item">
+                    <span class="legend-color" style="background: #38bdf8;"></span>
+                    <span>Cluster Tecnología</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color" style="background: #22c55e;"></span>
+                    <span>Cluster Deportes</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color" style="background: #f97316;"></span>
+                    <span>Cluster Arte</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color" style="background: #a855f7;"></span>
+                    <span>Cluster Mixto</span>
+                </div>
+            </div>
+            
+            <div class="explanation-box">
+                <h4>Burbujas de filtros</h4>
+                <p>Los clusters representan comunidades con intereses similares. Mientras esto mejora la relevancia del contenido, también puede limitar la exposición a ideas diferentes, creando "burbujas" informativas.</p>
+            </div>
+            
+            <div class="cluster-stats">
+                <h4>Estadísticas de agrupación</h4>
+                <div id="clusterStats" class="stats-list">
+                    <div class="stat-item">
+                        <span class="stat-label">Total de usuarios:</span>
+                        <span class="stat-value">9</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Clusters identificados:</span>
+                        <span class="stat-value">4</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Conexiones (similitud > 70%):</span>
+                        <span id="connectionsCount" class="stat-value">12</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="explanation-box" style="margin-top: 20px;">
+                <h4>Implicaciones sociales</h4>
+                <ul style="padding-left: 20px; color: #cbd5e1; line-height: 1.8;">
+                    <li><strong>Echo chambers:</strong> Refuerzo constante de creencias existentes</li>
+                    <li><strong>Polarización:</strong> Separación de grupos con opiniones distintas</li>
+                    <li><strong>Sesgo algorítmico:</strong> El sistema aprende y amplifica patrones</li>
+                    <li><strong>Diversidad limitada:</strong> Menos exposición a contenido diferente</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <div class="navigation-buttons">
+        <a href="recomendacion.html" class="nav-button prev">← Recomendación</a>
+        <a href="index.html" class="nav-button next">Volver al inicio →</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>Sistema educativo sobre vectores y algoritmos de recomendación</p>
+    <p>Esteban Santos, Martin Cordero</p>
+    <p>Universidad de las Fuerzas Armadas ESPE</p>
+    <p>Copyright 2026</p>
+</footer>
+
+<script src="./scripts/cluster.js"></script>
+</body>
+</html>
